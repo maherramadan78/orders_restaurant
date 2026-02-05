@@ -1,8 +1,8 @@
 # Order restaurant Website.
 
 # Descripción
-# Este proyecto es una pagina web estilo E-commerce para hacer ordenes de comida arabe autentica.
-# con un diseño elegante y sofisticado.
+ Este proyecto es una pagina web estilo E-commerce para hacer ordenes de comida arabe autentica.
+ con un diseño elegante y sofisticado.
 
 # Funcionalidades:
 Badges de vegetariano y picante
